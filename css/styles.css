@@ -543,6 +543,11 @@ attrib {
     text-overflow: ellipsis;
 }
 
+.ratings-table .champion-name .fa-crown {
+    color: #d4af37;
+    margin-right: 6px;
+}
+
 /* Media Queries for Responsiveness */
 @media (min-width: 769px) {
     .main-content {
